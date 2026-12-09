@@ -1,6 +1,0 @@
-.venv/
-__pycache__/
-*.pyc
-/sesion_log.txt
-/comparacion_matrices.png
-/*.csv
