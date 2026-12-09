@@ -2,7 +2,7 @@
 
 Desarrollé esta aplicación de consola como práctica de mi maestría en Ciencia de Datos. Partí de una clase que representa una matriz y fui agregando operaciones, validación de entradas, visualización y exportación de resultados.
 
-![Comparación de dos matrices de dos filas y dos columnas con una escala de color compartida](docs/comparacion.png)
+![Comparación de dos matrices de dos filas y dos columnas con una escala de color compartida](/comparacion.png)
 
 ## Una prueba desde el menú
 
